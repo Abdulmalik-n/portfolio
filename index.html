@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Malik | Cybersecurity</title>
+    <meta name="description"
+        content="Personal portfolio of Abdul Malik, Cybersecurity Undergraduate skilled in Ethical Hacking, Network Security, and Digital Forensics.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="fixed-background cyber-bg">
+        <!-- Ambient Grid -->
+        <div class="cyber-ambient-grid"></div>
+        
+        <!-- Rotating Radar -->
+        <div class="cyber-radar">
+            <div class="radar-scanner"></div>
+            <div class="radar-ring r-1"></div>
+            <div class="radar-ring r-2"></div>
+            <div class="radar-ring r-3"></div>
+        </div>
+
+        <!-- Floating Data Packets -->
+        <div class="data-packet p-1"></div>
+        <div class="data-packet p-2"></div>
+        <div class="data-packet p-3"></div>
+        <div class="data-packet p-4"></div>
+        <div class="data-packet p-5"></div>
+        
+        <!-- Global CRT Scanline -->
+        <div class="crt-scanline"></div>
+    </div>
+
+    <nav class="floating-nav">
+        <a href="#hero" class="creative-logo">
+            <div class="cyber-wave">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="logo-text-glitch" data-text="0xAM">0xAM</div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link">Whoami</a></li>
+            <li><a href="#skills" class="nav-link">Arsenal</a></li>
+            <li><a href="#ctf" class="nav-link">Engagements</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <div class="app-container">
+        <!-- Hero Section -->
+        <header class="section hero anti-gravity-container reveal-on-scroll" id="hero">
+            <div class="hero-content floating tiltable">
+                <h1 class="glitch" data-text="HELLO, I AM ABDUL MALIK">Hello, I am <span class="highlight">ABDUL
+                        MALIK</span>.</h1>
+                <p class="subtitle">BSc (Hons) Cybersecurity Undergraduate @ Staffordshire University.</p>
+                <p class="description">Skilled in Ethical Hacking, Network Security, and Digital Forensics.</p>
+                <div class="btn-group">
+                    <button class="neon-btn"
+                        onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        <span>Initiate Connection</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                    <a href="#projects" class="outline-btn"
+                        style="text-decoration: none; display: inline-flex; align-items: center; justify-content: center; margin-left: 1rem;">View
+                        Projects</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- About Me Section -->
+        <section class="section about anti-gravity-container reveal-on-scroll" id="about">
+            <h2 class="section-badge">01. Whoami</h2>
+
+            <div class="about-grid">
+                <!-- Left Column -->
+                <div class="about-left">
+                    <p class="about-text">I am a dedicated BSc (Hons) Cybersecurity student at the University of
+                        Staffordshire. I have a good understanding of network defense and ethical hacking, and I
+                        regularly use professional tools like Wireshark, Nmap, and Metasploit to beat challenges in CTFs
+                        and university projects. I love learning and am ready to bring my technical skills to a team to
+                        help protect the organization.</p>
+
+                    <div class="glass-card education-card tiltable parallax" data-speed="0.05">
+                        <div class="education">
+                            <h3>Education Trajectory</h3>
+                            <ul class="timeline">
+                                <li class="reveal-on-scroll stagger-1">
+                                    <span class="timeline-date">2024-2027</span>
+                                    <div class="timeline-content">
+                                        <h4><span class="highlight">BSc (Hons)</span> @ Uni of Staffordshire</h4>
+                                        <p>Cybersecurity Undergraduate</p>
+                                    </div>
+                                </li>
+                                <li class="reveal-on-scroll stagger-2">
+                                    <span class="timeline-date">Past</span>
+                                    <div class="timeline-content">
+                                        <h4><span class="highlight">APIIT IT Foundation</span></h4>
+                                        <p>Information Technology Fundamentals</p>
+                                    </div>
+                                </li>
+                                <li class="reveal-on-scroll stagger-3">
+                                    <span class="timeline-date">Past</span>
+                                    <div class="timeline-content">
+                                        <h4><span class="highlight">IGCSE O/L</span> @ Pak Shamaa School, Doha, Qatar
+                                        </h4>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="about-right tiltable parallax" data-speed="-0.03">
+                    <div class="profile-frame">
+                        <img src="profile.jpg" alt="Abdul Malik" class="profile-img-rect">
+                        <div class="profile-outline"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills anti-gravity-container reveal-on-scroll" id="skills">
+            <h2 class="section-badge">02. Arsenal</h2>
+            <div class="skills-grid">
+                <div class="glass-badge floating parallax reveal-on-scroll stagger-1" data-speed="0.08"
+                    style="animation-delay: 0s">
+                    <div class="badge-icon"
+                        style="background: rgba(var(--primary-rgb),0.1); border-color: rgba(var(--primary-rgb),0.3)">
+                        <svg class="w-6 h-6 outline-theme" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13.213 9.787a3.391 3.391 0 0 0-4.795 0l-3.425 3.426a3.39 3.39 0 0 0 4.795 4.794l.321-.304m-.321-4.49a3.39 3.39 0 0 0 4.795 0l3.424-3.426a3.39 3.39 0 0 0-4.794-4.795l-1.028.961" />
+                        </svg>
+                    </div>
+                    <h3>Networking</h3>
+                    <p>TCP/IP, DNS, DHCP, VLANs, VPN, Routing, Firewalls, AAA</p>
+                </div>
+                <div class="glass-badge floating parallax reveal-on-scroll stagger-2" data-speed="-0.04"
+                    style="animation-delay: 1s">
+                    <div class="badge-icon"
+                        style="background: rgba(var(--secondary-rgb),0.1); border-color: rgba(var(--secondary-rgb),0.3)">
+                        <svg class="w-6 h-6 outline-theme" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 11v5m0 0 2-2m-2 2-2-2M3 6v1a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1Zm2 2v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8H5Z" />
+                        </svg>
+                    </div>
+                    <h3>Security Tools</h3>
+                    <p>Nmap, Metasploit, Burp Suite, Hydra, Wireshark, Nessus</p>
+                </div>
+                <div class="glass-badge floating parallax reveal-on-scroll stagger-3" data-speed="0.06"
+                    style="animation-delay: 2s">
+                    <div class="badge-icon"
+                        style="background: rgba(var(--accent-rgb),0.1); border-color: rgba(var(--accent-rgb),0.3)">
+                        <svg class="w-6 h-6 outline-theme" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 13v-2a1 1 0 0 0-1-1h-.757l-.707-1.707.535-.536a1 1 0 0 0 0-1.414l-1.414-1.414a1 1 0 0 0-1.414 0l-.536.535L14 4.757V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v.757l-1.707.707-.536-.535a1 1 0 0 0-1.414 0L4.929 6.343a1 1 0 0 0 0 1.414l.536.536L4.757 10H4a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h.757l.707 1.707-.535.536a1 1 0 0 0 0 1.414l1.414 1.414a1 1 0 0 0 1.414 0l.536-.535 1.707.707V20a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-.757l1.707-.708.536.536a1 1 0 0 0 1.414 0l1.414-1.414a1 1 0 0 0 0-1.414l-.535-.536.707-1.707H20a1 1 0 0 0 1-1Z" />
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>OS & Prog</h3>
+                    <p>Linux (Kali, Ubuntu), Windows Server, Python, C/C#, SQL</p>
+                </div>
+                <div class="glass-badge floating parallax reveal-on-scroll stagger-4" data-speed="-0.06"
+                    style="animation-delay: 1.5s">
+                    <div class="badge-icon"
+                        style="background: rgba(var(--primary-rgb),0.1); border-color: rgba(var(--primary-rgb),0.3)">
+                        <svg class="w-6 h-6 outline-theme" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                            width="24" height="24" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 15v5m-3 0h6M4 11h16M5 15h14a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1Z" />
+                        </svg>
+                    </div>
+                    <h3>Certifications</h3>
+                    <p style="margin-bottom: 0.5rem;">LinkedIn Courses:</p>
+                    <ul
+                        style="list-style-type: disc; padding-left: 1.2rem; color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
+                        <li>Kali Linux for Advanced Pen Testing and Ethical Hacking</li>
+                        <li>Penetration Testing Essential Training</li>
+                        <li>Cert Prep: PMI Agile Certified Practitioner (PMI-ACP)®</li>
+                        <li>Cybersecurity Foundations</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTF Engagements Section -->
+        <section class="section ctf anti-gravity-container reveal-on-scroll" id="ctf">
+            <h2 class="section-badge">03. Engagements (CTF)</h2>
+            <p class="ctf-team">&lt; Team <span class="highlight">Ghost-x</span> &gt;</p>
+
+            <div class="ctf-grid">
+                <div class="ctf-hologram-card glass-card tiltable parallax reveal-on-scroll stagger-1"
+                    data-speed="0.04">
+                    <div class="ctf-image-wrapper dual-image">
+                        <img src="zeroday.jpeg" alt="ZERO-DAY 2026 Cover" class="ctf-dummy-img cover-img">
+                        <img src="zeroday2.jpeg" alt="ZERO-DAY 2026 Core" class="ctf-dummy-img core-img">
+                        <div class="hologram-overlay"></div>
+                    </div>
+                    <div class="ctf-info">
+                        <h3>ZERO-DAY 2026</h3>
+                        <div class="rank-badge glow-red">12th Place</div>
+                    </div>
+                </div>
+                <div class="ctf-hologram-card glass-card tiltable parallax reveal-on-scroll stagger-2"
+                    data-speed="-0.03">
+                    <div class="ctf-image-wrapper dual-image">
+                        <img src="aftermath_cover.jpg" alt="Aftermath Cover" class="ctf-dummy-img cover-img">
+                        <img src="aftermath_core2.jpg" alt="Aftermath Core" class="ctf-dummy-img core-img">
+                        <div class="hologram-overlay"></div>
+                    </div>
+                    <div class="ctf-info">
+                        <h3>Aftermath Apiit 2025</h3>
+                        <div class="rank-badge glow-blue">3rd Place</div>
+                    </div>
+                </div>
+                <div class="ctf-hologram-card glass-card tiltable parallax reveal-on-scroll stagger-3"
+                    data-speed="0.05">
+                    <div class="ctf-image-wrapper">
+                        <img src="https://picsum.photos/seed/ctf3/600/400" alt="Cyber Security Summit 2025"
+                            class="ctf-dummy-img">
+                        <div class="hologram-overlay"></div>
+                    </div>
+                    <div class="ctf-info">
+                        <h3>Cyber Security Summit 2025</h3>
+                        <div class="rank-badge glow-purple">7th Place</div>
+                    </div>
+                </div>
+                <div class="ctf-hologram-card glass-card tiltable parallax reveal-on-scroll stagger-1"
+                    data-speed="-0.02">
+                    <div class="ctf-image-wrapper dual-image">
+                        <img src="sleigh_cover.jpg" alt="Sleigh the Flag Cover" class="ctf-dummy-img cover-img">
+                        <img src="sleigh_core.jpg" alt="Sleigh the Flag Core" class="ctf-dummy-img core-img">
+                        <div class="hologram-overlay"></div>
+                    </div>
+                    <div class="ctf-info">
+                        <h3>Sleigh the Flag CTF 2025</h3>
+                        <div class="rank-badge glow-red">13th Place</div>
+                    </div>
+                </div>
+                <div class="ctf-hologram-card glass-card tiltable parallax reveal-on-scroll stagger-2"
+                    data-speed="0.03">
+                    <div class="ctf-image-wrapper">
+                        <img src="https://picsum.photos/seed/ctf5/600/400" alt="APIIT CTF" class="ctf-dummy-img">
+                        <div class="hologram-overlay"></div>
+                    </div>
+                    <div class="ctf-info">
+                        <h3>APIIT CTF</h3>
+                        <div class="rank-badge opacity-alt">Participant</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects List Section -->
+        <section class="section projects anti-gravity-container reveal-on-scroll" id="projects">
+            <h2 class="section-badge">04. Projects</h2>
+            <div class="project-list">
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-1" data-speed="0.03">
+                    <div class="project-number">01</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>CTF Cybersecurity Box</h3>
+                            <div class="tech-stack">
+                                <span>VMware</span><span>Linux</span><span>Python</span><span>Bashscripting</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>I engineered a custom CTF virtual machine centered on emerging cyber threats, featuring 10 progressive challenges designed to test advanced skills in web and binary exploitation, cryptography, reverse engineering, and digital forensics. Throughout the development process, I focused on building a realistic simulation of modern attack vectors, pairing each challenge with automated exploit validation and a professional risk assessment. This project served as a deep dive into offensive security and incident response, resulting in a robust lab environment and a comprehensive technical report that bridges the gap between theoretical security principles and practical, hands-on vulnerability research.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--primary-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-2" data-speed="-0.02">
+                    <div class="project-number">02</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Part-Time Job Opportunity Platform</h3>
+                            <div class="tech-stack">
+                                <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Developed a web-based platform designed to connect students with part-time employment using the MERN stack and Agile methodology. As the Full-Stack Developer, Scrum Master, and QA Lead, I managed the project across three iterative sprints, focusing on role-based functionalities, requirement gathering, and UI/UX prototyping. The process involved end-to-end involvement from initial design through to rigorous testing and final deployment, ensuring a streamlined and efficient workflow for all users.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--secondary-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-3" data-speed="0.05">
+                    <div class="project-number">03</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Cyber Security Lab Design</h3>
+                            <div class="tech-stack">
+                                <span>Python</span><span>IDS/IPS</span><span>SIEM</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Developed a simulated healthcare security lab environment designed to defend sensitive patient data against realistic attack vectors. The infrastructure integrated IDS/IPS and SIEM solutions for real-time monitoring and threat detection, alongside a custom Python script utilizing AES-256 encryption to ensure secure data-at-rest. The project focused on configuring network security layers, establishing automated alerting systems, and implementing cryptographic standards to maintain high-level confidentiality and integrity within a clinical network framework.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--accent-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-1" data-speed="-0.04">
+                    <div class="project-number">04</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Ethical Hacking & Penetration Testing</h3>
+                            <div class="tech-stack">
+                                <span>Nmap</span><span>Metasploit</span><span>Nessus</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Conducted a comprehensive security assessment of a target environment, simulating real-world attack scenarios to identify and remediate critical vulnerabilities. The project followed the full penetration testing lifecycle, beginning with active and passive reconnaissance and progressing to systematic vulnerability scanning using Nmap and Nessus. Leveraging the Metasploit Framework, I executed controlled exploits to demonstrate potential risks, followed by the documentation of robust countermeasures and security hardening strategies to mitigate identified threats and strengthen the overall system defense.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--accent-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-2" data-speed="0.06">
+                    <div class="project-number">05</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Gym Management System</h3>
+                            <div class="tech-stack">
+                                <span>C#</span><span>MySQL</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Developed a robust C# desktop application designed to streamline the administration of fitness facilities and member services. The system integrates a MySQL database to efficiently manage membership records, subscription tiers, and automated class scheduling. By focusing on database normalization and a user-centric interface, the application provides a centralized platform for tracking member attendance, processing renewals, and maintaining an organized digital record of gym operations.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--primary-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-3" data-speed="-0.05">
+                    <div class="project-number">06</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Hospital Management Website</h3>
+                            <div class="tech-stack">
+                                <span>HTML/CSS</span><span>JS</span><span>JSON</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Developed a responsive healthcare platform featuring a centralized hospital dashboard and a dedicated pharmacy management interface. The system utilizes JSON for efficient data management and dynamic content rendering, ensuring real-time updates for patient records and pharmaceutical inventory. Designed with a focus on cross-device compatibility, the project provides a seamless user experience for medical staff to monitor hospital operations and manage prescriptions through an intuitive, data-driven front-end architecture.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--secondary-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+
+                <div class="project-list-item glass-card tiltable parallax reveal-on-scroll stagger-4" data-speed="0.02">
+                    <div class="project-number">07</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>APIIT Network Infrastructure Design</h3>
+                            <div class="tech-stack">
+                                <span>Cisco PT</span><span>VLANs</span><span>ACLs</span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p>Engineered a multi-branch network architecture for a three-location campus using Cisco Packet Tracer to simulate a robust enterprise environment. The design involved the strategic configuration of VLANs for departmental segmentation, Access Control Lists (ACLs) to enforce granular security policies, and dynamic routing protocols to ensure seamless inter-branch connectivity. This project focused on optimizing network traffic flow and implementing defense-in-depth strategies to maintain high availability and data integrity across a distributed institutional framework.</p>
+                        </div>
+                    </div>
+                    <div class="project-glow" style="--glow-color: var(--accent-color)"></div>
+                    <div class="border-trace"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact anti-gravity-container reveal-on-scroll" id="contact">
+            <h2 class="section-badge">05. Contact</h2>
+            <div class="contact-simple-card glass-card tiltable floating parallax" data-speed="-0.03"
+                style="animation-delay: 2.5s">
+                <div class="contact-content">
+                    <div class="mail-icon-container">
+                        <svg class="mail-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m3.5 5.5 7.893 6.036a1 1 0 0 0 1.214 0L20.5 5.5M4 19h16a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1Z"/>
+                        </svg>
+                    </div>
+                    <h3>Get In Touch</h3>
+                    <p>I am currently open to new opportunities, internships, and collaborations. Feel free to reach out!</p>
+                    <a href="mailto:abdumaliknaushad@gmail.com" class="neon-btn mail-btn">
+                        <span>Send Message</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="glass-line"></div>
+            <p>sys.exit(0) | Initiated by Abdul Malik</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
